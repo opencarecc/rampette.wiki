@@ -1,1 +1,35 @@
-Welcome to the rampette wiki!
+# _∽build the Rampette device~_
+## Introduction
+A solution for disabled persons accessibility to shops and buildings where presence of an operator is needed, could be this electronic project. Actually you can adapt the same concept to many different issues, like being on call for your son, or knew when your pet is coming back to home.
+
+# B.O.M.
+
+On Adafruit IoT online shop [[https://www.adafruit.com/category/342]] you can buy the components to assemble the kit:
+* one ADAFRUIT FEATHER 32U4 RFM95 LORA RADIO [[https://www.adafruit.com/product/3078]]
+* one ADAFRUIT FEATHER M0 BLUEFRUIT LE [[https://www.adafruit.com/product/2995]]
+* one ADAFRUIT LORA RADIO FEATHERWING - RFM95W [[https://www.adafruit.com/product/3231]]
+
+Then you also need some other more common components:
+* a push-button suitable to be applied on the 3D printed case, or any push-button you would like to use if your case is different
+* a LED
+* two 220 ohm resistors 
+* two 1 KΩ resistors 
+* A little push-button for PCB
+* a piezo-speacker like this one [[https://www.sparkfun.com/products/11089]]
+* a NPN transistor like 2N3904
+* a SPDT slide-switch with three terminals like this one [[https://www.sparkfun.com/products/14330]]
+* a vibration motor like [[https://www.sparkfun.com/products/8449]]
+* a diode like 1N4001 
+* a few centimeters of digital RGB LED strip like this one [[https://www.adafruit.com/product/1376]]
+
+
+# Transmitter
+
+
+<img src="https://github.com/opencarecc/rampette/blob/master/chiamata/iteration2/trasmitter/campanello_schematics.png" width="350">
+
+# Receiver
+
+<img src="https://github.com/opencarecc/rampette/blob/master/chiamata/iteration2/receiver/ricevitore.png" width="750">
+
+...
