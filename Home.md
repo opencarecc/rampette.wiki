@@ -28,7 +28,7 @@ The transmitter device is composed by two modules, which can be connected togeth
 
 <img src="https://cdn-shop.adafruit.com/970x728/3231-06.jpg" width="500">
 
-To understand the circuit and where to connect LED, resistors and button, see following scheme. Blue and red wires match with positive and negative poles of power source, usually a Li-Po rechargeable battery.
+To understand the circuit and where to connect LED, resistors and button, see following scheme. Blue and red wires on the breadboard match with positive and negative poles of power source, usually a Li-Po rechargeable battery.
 
 <img src="https://github.com/opencarecc/rampette/blob/master/chiamata/iteration2/trasmitter/campanello_schematics.png" width="400">
 
@@ -37,7 +37,14 @@ The receiver is the module in the picture, and you need to connect to it some mo
 
 <img src="https://cdn-shop.adafruit.com/970x728/3078-04.jpg" width="500">
 
+Like as for the transmitter you can follow the circuit diagram to understand where to solder wires.
 
 <img src="https://github.com/opencarecc/rampette/blob/master/chiamata/iteration2/receiver/ricevitore.png" width="750">
 
+# The 3D printed cases
+We designed a pair of containers for both transmitter and receiver. You can easily print them if you have a 3D printer at home, otherwise you can ask a MakerSpace for help.
+
+You can download .STL files for cases here:
+* Transmitter: [[https://drive.google.com/open?id=0B0qvUw7NPWMFcXpaM3FrT0FPRUU]]
+* Receiver: [[https://drive.google.com/open?id=0B0qvUw7NPWMFYXB0amtlNGIwOVk]]
 ...
