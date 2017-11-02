@@ -33,7 +33,7 @@ To understand the circuit and where to connect LED, resistors and button, see fo
 <img src="https://github.com/opencarecc/rampette/blob/master/chiamata/iteration2/trasmitter/campanello_schematics.png" width="400">
 
 # Receiver
-The receiver is the FEATHER 32U4 RFM95 LORA RADIO module you see in the picture, and you need to connect to it some more components, as the speacker, the switch, and an RGB LED strip.
+The receiver is the FEATHER 32U4 RFM95 LORA RADIO module you see in the picture, and you need to connect to it some more components, as the speaker, the switch, and an RGB LED strip.
 
 <img src="https://cdn-shop.adafruit.com/970x728/3078-04.jpg" width="500">
 
