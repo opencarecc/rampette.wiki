@@ -24,7 +24,7 @@ Then you also need some other more common components:
 * two Lithium Ion Batteries, like [[https://www.sparkfun.com/products/13854]]
 
 # Transmitter
-The transmitter device is composed by two modules, which can be connected together as in the picture.
+The transmitter device is composed by two modules (FEATHER M0 BLUEFRUIT LE and LORA RADIO FEATHERWING), which can be overlapped one each-other and connected together as in the picture.
 
 <img src="https://cdn-shop.adafruit.com/970x728/3231-06.jpg" width="500">
 
@@ -33,7 +33,7 @@ To understand the circuit and where to connect LED, resistors and button, see fo
 <img src="https://github.com/opencarecc/rampette/blob/master/chiamata/iteration2/trasmitter/campanello_schematics.png" width="400">
 
 # Receiver
-The receiver is the module in the picture, and you need to connect to it some more components, as the speacker, the switch, and an RGB LED strip.
+The receiver is the FEATHER 32U4 RFM95 LORA RADIO module you see in the picture, and you need to connect to it some more components, as the speacker, the switch, and an RGB LED strip.
 
 <img src="https://cdn-shop.adafruit.com/970x728/3078-04.jpg" width="500">
 
