@@ -5,9 +5,9 @@ A solution for disabled persons accessibility to shops and buildings where prese
 # B.O.M.
 
 On Adafruit IoT online shop [[https://www.adafruit.com/category/342]] you can buy the components to assemble the kit:
-* one ADAFRUIT FEATHER 32U4 RFM95 LORA RADIO [[https://www.adafruit.com/product/3078]]
 * one ADAFRUIT FEATHER M0 BLUEFRUIT LE [[https://www.adafruit.com/product/2995]]
 * one ADAFRUIT LORA RADIO FEATHERWING - RFM95W [[https://www.adafruit.com/product/3231]]
+* one ADAFRUIT FEATHER 32U4 RFM95 LORA RADIO [[https://www.adafruit.com/product/3078]]
 
 Then you also need some other more common components:
 * a push-button suitable to be applied on the 3D printed case, or any push-button you would like to use if your case is different
@@ -46,7 +46,7 @@ You should now upload the code to your devices by USB cable. To do that follow t
 * Install Arduino IDE [[https://www.arduino.cc/en/Main/Software]]
 * Set up Arduino IDE as explained here [[https://learn.adafruit.com/adafruit-feather-m0-radio-with-lora-radio-module/setup]]
 * Possibly you have to install driver for Windows 7 as described here [[https://learn.adafruit.com/adafruit-feather-m0-radio-with-lora-radio-module/using-with-arduino-ide#install-drivers-windows-7-only]]
-
+* The FEATHER M0 ... [[https://learn.adafruit.com/adafruit-feather-m0-radio-with-lora-radio-module/adapting-sketches-to-m0]]
 
 # 3D printed cases
 We designed a pair of containers for both transmitter and receiver. You can easily print them if you have a 3D printer at home, otherwise you can ask a MakerSpace for help.
