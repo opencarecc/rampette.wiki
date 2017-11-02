@@ -24,7 +24,9 @@ Then you also need some other more common components:
 
 
 # Transmitter
+The transmitter device is composed by two modules, which can be connected together as in the picture.
 
+<img src="https://cdn-shop.adafruit.com/970x728/3231-06.jpg" width="600">
 
 <img src="https://github.com/opencarecc/rampette/blob/master/chiamata/iteration2/trasmitter/campanello_schematics.png" width="350">
 
