@@ -41,7 +41,14 @@ Like as for the transmitter you can follow the circuit diagram to understand whe
 
 <img src="https://github.com/opencarecc/rampette/blob/master/chiamata/iteration2/receiver/ricevitore.png" width="750">
 
-# The 3D printed cases
+# Code
+You should now upload the code to your devices by USB cable. To do that follow these simple steps:
+* Install Arduino IDE [[https://www.arduino.cc/en/Main/Software]]
+* Set up Arduino IDE as explained here [[https://learn.adafruit.com/adafruit-feather-m0-radio-with-lora-radio-module/setup]]
+* Possibly you have to install driver for Windows 7 as described here [[https://learn.adafruit.com/adafruit-feather-m0-radio-with-lora-radio-module/using-with-arduino-ide#install-drivers-windows-7-only]]
+
+
+# 3D printed cases
 We designed a pair of containers for both transmitter and receiver. You can easily print them if you have a 3D printer at home, otherwise you can ask a MakerSpace for help.
 
 You can download .STL files for cases here:
