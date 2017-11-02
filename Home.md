@@ -21,16 +21,22 @@ Then you also need some other more common components:
 * a vibration motor like [[https://www.sparkfun.com/products/8449]]
 * a diode like 1N4001 
 * a few centimeters of digital RGB LED strip like this one [[https://www.adafruit.com/product/1376]]
-
+* two Lithium Ion Batteries, like [[https://www.sparkfun.com/products/13854]]
 
 # Transmitter
 The transmitter device is composed by two modules, which can be connected together as in the picture.
 
-<img src="https://cdn-shop.adafruit.com/970x728/3231-06.jpg" width="600">
+<img src="https://cdn-shop.adafruit.com/970x728/3231-06.jpg" width="500">
 
-<img src="https://github.com/opencarecc/rampette/blob/master/chiamata/iteration2/trasmitter/campanello_schematics.png" width="350">
+To understand the circuit and where to connect LED, resistors and button, see following scheme. Blue and red wires match with positive and negative poles of power source, usually a Li-Po rechargeable battery.
+
+<img src="https://github.com/opencarecc/rampette/blob/master/chiamata/iteration2/trasmitter/campanello_schematics.png" width="400">
 
 # Receiver
+The receiver is the module in the picture, and you need to connect to it some more components, as the speacker, the switch, and an RGB LED strip.
+
+<img src="https://cdn-shop.adafruit.com/970x728/3078-04.jpg" width="500">
+
 
 <img src="https://github.com/opencarecc/rampette/blob/master/chiamata/iteration2/receiver/ricevitore.png" width="750">
 
