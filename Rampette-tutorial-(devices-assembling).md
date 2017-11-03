@@ -15,7 +15,7 @@ Then you also need some other more common components:
 * two 220 ohm resistors 
 * two 1 KΩ resistors 
 * A little push-button for PCB
-* a piezo-speacker like this one [[https://www.sparkfun.com/products/11089]]
+* a piezo-speaker like this one [[https://www.sparkfun.com/products/11089]]
 * a NPN transistor like 2N3904
 * a SPDT slide-switch with three terminals like this one [[https://www.sparkfun.com/products/14330]]
 * a vibration motor like [[https://www.sparkfun.com/products/8449]]
