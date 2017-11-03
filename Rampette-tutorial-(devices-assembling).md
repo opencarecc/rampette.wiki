@@ -47,21 +47,22 @@ You should now upload the code to your devices by USB cable. To do that follow t
 * Set up Arduino IDE as explained here [[https://learn.adafruit.com/adafruit-feather-m0-radio-with-lora-radio-module/setup]]
 * Possibly you have to install driver for Windows 7 as described here [[https://learn.adafruit.com/adafruit-feather-m0-radio-with-lora-radio-module/using-with-arduino-ide#install-drivers-windows-7-only]]
 * Before uploading the Rampette code you should test your hardware by loading up a simple blinking code like this one:
-`// the setup function runs once when you press reset or power the board
+```Processing
+// the setup function runs once when you press reset or power the board
 void setup() {
   // initialize digital pin 13 as an output.
   pinMode(13, OUTPUT);
 }
-
 // the loop function runs over and over again forever
 void loop() {
   digitalWrite(13, HIGH);   // turn the LED on (HIGH is the voltage level)
   delay(1000);              // wait for a second
   digitalWrite(13, LOW);    // turn the LED off by making the voltage LOW
   delay(1000);              // wait for a second
-}` 
-If the device LED blnks every second it means you can go on loading up the Rampette code:
+}
+```
 
+If the device LED blinks every second it means you can go on loading up the Rampette code:
 
 # 3D printed cases
 We designed a pair of containers for both transmitter and receiver. You can easily print them if you have a 3D printer at home, otherwise you can ask a MakerSpace for help.
