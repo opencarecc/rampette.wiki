@@ -41,7 +41,7 @@ Like as for the transmitter you can follow the circuit diagram to understand whe
 
 <img src="https://github.com/opencarecc/rampette/blob/master/chiamata/iteration2/receiver/ricevitore.png" width="750">
 
-# Code
+# Software
 You should now upload the code to your devices by USB cable. To do that follow these simple steps:
 * Install Arduino IDE [[https://www.arduino.cc/en/Main/Software]]
 * Set up Arduino IDE as explained here [[https://learn.adafruit.com/adafruit-feather-m0-radio-with-lora-radio-module/setup]]
@@ -62,8 +62,269 @@ void loop() {
 }
 ```
 
-If the device LED blinks every second it means you can go on loading up the Rampette code:
+If the device LED blinks every second it means you can go on loading up the Rampette code.
 
+# Code
+The code to load up on the Transmitter is the following:
+
+```Processing
+#include "Adafruit_BLE.h"
+#include "Adafruit_BluefruitLE_SPI.h"
+#include "Adafruit_BluefruitLE_UART.h"
+#include "BluefruitConfig.h"
+
+////////////////////////////////////////////
+/////////////////CONNECTIONS////////////////
+////////////////////////////////////////////
+
+int buttonPin = 13;
+int ledPin = 12;
+
+////////////////////////////////////////////
+/////////////////STATE_MACHINE//////////////
+////////////////////////////////////////////
+
+int state = 0;
+
+////////////////////////////////////////////
+////////////////LORA_DEVICE_ID//////////////
+////////////////////////////////////////////
+
+//const word ID = 61309;
+//const word ID_RX = 61308;
+
+//const word ID = 61311;
+//const word ID_RX = 61310;
+
+const word ID = 61313;
+const word ID_RX = 613012;
+
+////////////////////////////////////////////
+/////////////////BLE_&_BEACON///////////////
+////////////////////////////////////////////
+
+#define BEACON_MAJOR               "0x0000"
+#define BEACON_MINOR               "0x0002"
+#define LOCAL_NAME                 "rampette"
+
+int32_t charid_string;
+int32_t charid_number;
+
+Adafruit_BluefruitLE_SPI ble(BLUEFRUIT_SPI_CS, BLUEFRUIT_SPI_IRQ, BLUEFRUIT_SPI_RST);
+boolean BLE_connected = false;
+
+void setup() {
+  pinMode(buttonPin, INPUT_PULLUP);
+  pinMode(ledPin, OUTPUT);
+  initradio();
+
+  initBluetooth();
+  setupBeacon();
+  setupGatt();
+  getGATTList();
+
+  ble.reset(); //you ned to reset the ble after the configuration
+  Serial.println();
+}
+
+void loop() {
+  stateMachine();
+  ble.update(200);
+}
+
+void stateMachine() {
+  switch (state) {
+    case 0: //nothing is happening
+      analogWrite(ledPin, 0);
+
+      if (checkbutton()) {
+        state = 1;
+        resetTimer();
+        Serial.println("Going to state 1");
+        //effettuo la chiamata
+        sendData();
+      }
+      break;
+    case 1:
+      fadeLed();
+      //aspetto conferma ricezione
+
+      if (receiveData()) {
+        state = 2;
+        resetTimer();
+        Serial.println("Going to state 2");
+        writeCharacteristic(1, 2);
+        readCharacteristic(1);
+      } if (timeout()) {
+        Serial.println("TIMEOUT: Going to state 0");
+        writeCharacteristic(2, 0);
+        state = 0;
+      }
+
+      break;
+    case 2:
+      digitalWrite(ledPin, HIGH);
+
+//     this piece was introduced to try to read the value received by the app
+//      readCharacteristic(2);
+//      String returnMsg=readBleResponse();
+//      Serial.println(">>>>>>>>>>");
+//      Serial.println(returnMsg);
+//      Serial.println("<<<<<<<<<<");
+//
+//      lookFor4(returnMsg);
+//      
+      if (timeout()) {
+        Serial.println("Going to state 0");
+        state = 0;
+        ble.reset();
+      }
+      break;
+  }
+}
+
+void BLE_connected_callback(void) {
+  Serial.println( "Connected to BLE");
+  Serial.println( "Going to state 1...");
+  //accendo il led
+  digitalWrite(ledPin, HIGH);
+  resetTimer();
+  sendData();
+  state = 1;
+  BLE_connected = true;
+}
+
+void BLE_disconnected_callback(void) {
+  Serial.println( F("Disconnected") );
+  BLE_connected = false;
+}
+```
+And here you have the code for the Receiver:
+```Processing
+#include <Adafruit_NeoPixel.h>
+#include "NeoPatterns.h"
+#include "notes.h"
+
+////////////////////////////////////////////
+/////////////////CONNECTIONS////////////////
+////////////////////////////////////////////
+
+#define BUTTON_PIN      A5
+#define VIBRATION_PIN   13
+#define MODE_A_PIN      10
+#define MODE_B_PIN      11
+#define MODE_C_PIN      12
+#define SPEAKER_PIN     6
+
+////////////////////////////////////////////
+//////////////////NEO_PIXELS////////////////
+////////////////////////////////////////////
+
+#define PIXELRING_PIN   9
+#define PIXELRING_COUNT 23
+
+void ledComplete();
+NeoPatterns leds (PIXELRING_COUNT, PIXELRING_PIN, NEO_GRB + NEO_KHZ400, & ledComplete);
+
+uint32_t spento = leds.Color(0, 0, 0);
+uint32_t bianco = leds.Color(255, 255, 255);
+uint32_t blue = leds.Color(20, 20, 200);
+uint32_t indigo = leds.Color(75, 0, 130);
+
+////////////////////////////////////////////
+////////////////LORA_DEVICE_ID//////////////
+////////////////////////////////////////////
+
+//const word ID = 61308;
+//const word ID_RX = 61309;
+
+//const word ID = 61310;
+//const word ID_RX = 61311;
+
+const word ID = 61312;
+const word ID_RX = 61313;
+
+////////////////////////////////////////////
+/////////////////STATE_MACHINE//////////////
+////////////////////////////////////////////
+
+int state = 0;
+
+////////////////////////////////////////////
+////////////////RECEIVER_MODE///////////////
+////////////////////////////////////////////
+
+int mode = 0 ;
+//0=light
+//1=light+vibration
+//2=light+vibration+sound
+
+void setup() {
+  pinMode(BUTTON_PIN, INPUT_PULLUP);
+
+  pinMode(VIBRATION_PIN, OUTPUT);
+  digitalWrite(VIBRATION_PIN, LOW);
+
+  pinMode(MODE_A_PIN, INPUT_PULLUP);
+  pinMode(MODE_B_PIN, INPUT_PULLUP);
+  pinMode(MODE_C_PIN, INPUT_PULLUP);
+
+  initradio();
+
+  leds.begin();
+  leds.SetFullColor(spento);
+}
+
+void loop() {
+  leds.update();
+  stateMachine();
+  checkMode();
+}
+
+void stateMachine() {
+  switch (state) {
+    case 0:
+
+      if (receiveData()) {
+        state = 1;
+        leds.Fade(bianco, spento, 20, 20, FORWARD); //start fade animation
+        resetTimer();
+
+      }
+      break;
+
+    case 1:
+      if (mode == 2) {
+        playMelody(); //play the melody
+        vibrate();
+      }
+      else if (mode == 1) {
+        vibrate();
+      }
+      
+      //aspetto bottone
+      if (checkbutton()) {
+        //se premuto trasmetto sto arrivando
+        leds.SetFullColor(spento);
+        sendData();
+        state = 0;
+        resetMelody();
+        stopVibration();
+      }
+       if (timeout()) {
+        state = 0;
+        leds.SetFullColor(spento);
+        resetMelody();
+        stopVibration();
+      }
+      break;
+  }
+}
+
+void ledComplete() {
+  leds.reverse();
+}
+```
 # 3D printed cases
 We designed a pair of containers for both transmitter and receiver. You can easily print them if you have a 3D printer at home, otherwise you can ask a MakerSpace for help.
 
