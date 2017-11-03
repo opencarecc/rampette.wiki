@@ -50,6 +50,8 @@ You should now upload the code to your devices by USB cable. To do that follow t
 # 3D printed cases
 We designed a pair of containers for both transmitter and receiver. You can easily print them if you have a 3D printer at home, otherwise you can ask a MakerSpace for help.
 
+<img src="https://lh6.googleusercontent.com/5OCcyfQF2WJV8vJNm2ohzblIEx4ZfQ0asF2NHexws-fIlbZ89dsltqgaSliNYyq-xhVnCwCJQo_jUqw=w1600-h769" width="500">
+
 You can download .STL files for cases here:
 * Transmitter: [[https://drive.google.com/open?id=0B0qvUw7NPWMFcXpaM3FrT0FPRUU]]
 * Receiver: [[https://drive.google.com/open?id=0B0qvUw7NPWMFYXB0amtlNGIwOVk]]
