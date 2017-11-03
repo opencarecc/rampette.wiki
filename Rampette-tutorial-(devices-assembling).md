@@ -334,4 +334,11 @@ You can download .STL files for cases here:
 * Transmitter: [[https://drive.google.com/open?id=0B0qvUw7NPWMFcXpaM3FrT0FPRUU]]
 * Receiver: [[https://drive.google.com/open?id=0B0qvUw7NPWMFYXB0amtlNGIwOVk]]
 
+You have to cut from a Plexiglas sheet the rear covers.
+...
+ 
+# Assembling
+Once you had both cases printed, you can insert components and lock them in place before close the covers.
+Look at pictures to see how the inside should appear.
+...
 ...
