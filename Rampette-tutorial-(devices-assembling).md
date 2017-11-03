@@ -20,7 +20,7 @@ Then you also need some other more common components:
 * a SPDT slide-switch with three terminals like this one [[https://www.sparkfun.com/products/14330]]
 * a vibration motor like [[https://www.sparkfun.com/products/8449]]
 * a diode like 1N4001 
-* a few centimeters of digital RGB LED strip like this one [[https://www.adafruit.com/product/1376]]
+* a few centimeters of Adafruit NeoPixel digital RGB LED strip [[https://www.adafruit.com/product/1376]]
 * two Lithium Ion Batteries, like [[https://www.sparkfun.com/products/13854]]
 
 # Transmitter
