@@ -199,7 +199,7 @@ void BLE_disconnected_callback(void) {
   BLE_connected = false;
 }
 ```
-And here you have the code for the Receiver:
+And here is the Receiver code:
 ```Processing
 #include <Adafruit_NeoPixel.h>
 #include "NeoPatterns.h"
