@@ -207,9 +207,6 @@ And you have to save in your folder these files which are needed:
 * Adafruit_BluefruitLE_UART.h
 [[https://github.com/adafruit/Adafruit_BluefruitLE_nRF51/blob/master/Adafruit_BluefruitLE_UART.h]]
 * BluefruitConfig.h [[https://github.com/opencarecc/rampette/blob/master/chiamata/iteration2/trasmitter/breadboardProtoTrasmitter/BluefruitConfig.h]]
-* lora.ino [[https://github.com/opencarecc/rampette/blob/master/chiamata/iteration2/trasmitter/breadboardProtoTrasmitter/lora.ino]]
-* BLE.ino [[https://github.com/opencarecc/rampette/blob/master/chiamata/iteration2/trasmitter/breadboardProtoTrasmitter/BLE.ino]]
-.... (DA VERIFICARE!!)
 
 Now here is the Receiver code:
 ```Processing
@@ -340,6 +337,8 @@ void ledComplete() {
 And save these files too:
 * notes.h [[https://github.com/opencarecc/rampette/blob/master/chiamata/iteration2/receiver/breadboardProtoReceiver/notes.h]]
 * NeoPatterns.h [[https://github.com/opencarecc/rampette/blob/master/chiamata/iteration2/receiver/breadboardProtoReceiver/NeoPatterns.h]]
+* Adafruit_NeoPixel.h
+[[https://github.com/adafruit/Adafruit_NeoPixel/blob/master/Adafruit_NeoPixel.h]]
 
 # 3D printed cases
 We designed a pair of containers for both transmitter and receiver. You can easily print them if you have a 3D printer at home, otherwise you can ask a MakerSpace for help.
