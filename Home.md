@@ -30,7 +30,7 @@ The transmitter device is composed by two modules (FEATHER M0 BLUEFRUIT LE and L
 
 To understand the circuit and where to connect LED, resistors and button, see following scheme. Blue and red wires on the breadboard match with positive and negative poles of power source, usually a Li-Po rechargeable battery.
 
-<img src="https://github.com/opencarecc/rampette/blob/master/chiamata/iteration2/trasmitter/campanello_schematics.png" width="400">
+<img src="https://raw.githubusercontent.com/opencarecc/rampette/master/chiamata/iteration2/trasmitter/transmitter.png" width="600">
 
 # Receiver
 The receiver is the FEATHER 32U4 RFM95 LORA RADIO module you see in the picture, and you need to connect to it some more components, as the speaker, the switch, and an RGB LED strip.
@@ -39,7 +39,7 @@ The receiver is the FEATHER 32U4 RFM95 LORA RADIO module you see in the picture,
 
 Like as for the transmitter you can follow the circuit diagram to understand where to solder wires.
 
-<img src="https://github.com/opencarecc/rampette/blob/master/chiamata/iteration2/receiver/ricevitore.png" width="750">
+<img src="https://raw.githubusercontent.com/opencarecc/rampette/master/chiamata/iteration2/receiver/receiver.png" width="800">
 
 # Software
 You should now upload the code to your devices by USB cable. To do that follow these simple steps:
@@ -200,6 +200,12 @@ void BLE_disconnected_callback(void) {
 }
 ```
 And you have to save in your folder these files which are needed:
+* Adafruit_BLE.h
+[[https://github.com/frep/Arduino/blob/master/libraries/Adafruit_BluefruitLE_nRF51/Adafruit_BLE.h]]
+* Adafruit_BluefruitLE_SPI.h
+[[https://github.com/adafruit/Adafruit_BluefruitLE_nRF51/blob/master/Adafruit_BluefruitLE_SPI.h]]
+* Adafruit_BluefruitLE_UART.h
+[[https://github.com/adafruit/Adafruit_BluefruitLE_nRF51/blob/master/Adafruit_BluefruitLE_UART.h]]
 * BluefruitConfig.h [[https://github.com/opencarecc/rampette/blob/master/chiamata/iteration2/trasmitter/breadboardProtoTrasmitter/BluefruitConfig.h]]
 * lora.ino [[https://github.com/opencarecc/rampette/blob/master/chiamata/iteration2/trasmitter/breadboardProtoTrasmitter/lora.ino]]
 * BLE.ino [[https://github.com/opencarecc/rampette/blob/master/chiamata/iteration2/trasmitter/breadboardProtoTrasmitter/BLE.ino]]
