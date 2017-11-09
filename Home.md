@@ -343,7 +343,9 @@ And save these files too:
 # 3D printed cases
 We designed a pair of containers for both transmitter and receiver. You can easily print them if you have a 3D printer at home, otherwise you can ask a MakerSpace for help.
 
-<img src="https://lh6.googleusercontent.com/5OCcyfQF2WJV8vJNm2ohzblIEx4ZfQ0asF2NHexws-fIlbZ89dsltqgaSliNYyq-xhVnCwCJQo_jUqw=w1600-h769" width="500">
+<img src="https://raw.githubusercontent.com/opencarecc/rampette/master/chiamata/iteration2/receiver/transm-receiv.jpg" width="600">
+
+<img src="https://github.com/opencarecc/rampette/blob/master/chiamata/iteration2/trasmitter/transmit02.jpg" width="600">
 
 You can download .STL files for cases here:
 * Transmitter: [[https://drive.google.com/open?id=0B0qvUw7NPWMFcXpaM3FrT0FPRUU]]
@@ -355,5 +357,11 @@ You have to cut from a Plexiglas sheet the rear covers.
 # Assembling
 Once you had both cases printed, you can insert components and lock them in place before close the covers.
 Look at pictures to see how the inside should appear.
+
+<img src="https://raw.githubusercontent.com/opencarecc/rampette/master/chiamata/iteration2/receiver/receiver01.jpg" width="600">
+
+<img src="https://raw.githubusercontent.com/opencarecc/rampette/master/chiamata/iteration2/trasmitter/transmit04.jpg" width="600">
+
+<img src="https://raw.githubusercontent.com/opencarecc/rampette/master/chiamata/iteration2/trasmitter/transmit03.jpg" width="600">
 ...
 ...
