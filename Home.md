@@ -1,10 +1,10 @@
 # _∽build the Rampette device~_
 # Introduction
-A solution for disabled persons accessibility to shops and buildings where presence of an operator is needed, could be this electronic project. Actually you can adapt the same concept to many different issues, like being on call for your son, or knew when your pet is coming back to home.
+A solution for disabled persons accessibility to shops and buildings where presence of an operator is needed, could be this electronic project. Actually you can adapt same concept to many different issues, like being on call for your son, or being informed when your pet is coming back to home.
 
 # B.O.M.
 
-On Adafruit IoT online shop [[https://www.adafruit.com/category/342]] you can buy the components to assemble the kit:
+On Adafruit IoT online shop [[https://www.adafruit.com/category/342]] you can buy main components to assemble the kit:
 * one ADAFRUIT FEATHER M0 BLUEFRUIT LE [[https://www.adafruit.com/product/2995]]
 * one ADAFRUIT LORA RADIO FEATHERWING - RFM95W [[https://www.adafruit.com/product/3231]]
 * one ADAFRUIT FEATHER 32U4 RFM95 LORA RADIO [[https://www.adafruit.com/product/3078]]
@@ -14,7 +14,7 @@ Then you also need some other more common components:
 * a LED
 * two 220 ohm resistors 
 * two 1 KΩ resistors 
-* A little push-button for PCB
+* a little push-button for PCB
 * a piezo-speaker like this one [[https://www.sparkfun.com/products/11089]]
 * a NPN transistor like 2N3904
 * a SPDT slide-switch with three terminals like this one [[https://www.sparkfun.com/products/14330]]
@@ -24,11 +24,11 @@ Then you also need some other more common components:
 * two Lithium Ion Batteries, like [[https://www.sparkfun.com/products/13854]]
 
 # Transmitter
-The transmitter device is composed by two modules (FEATHER M0 BLUEFRUIT LE and LORA RADIO FEATHERWING), which can be overlapped one each-other and connected together as in the picture.
+The transmitter device is composed by two different modules (FEATHER M0 BLUEFRUIT LE and LORA RADIO FEATHERWING), which are overlapped one on each-other and connected together as in the picture.
 
 <img src="https://cdn-shop.adafruit.com/970x728/3231-06.jpg" width="500">
 
-To understand the circuit and where to connect LED, resistors and button, see following scheme. Blue and red wires on the breadboard match with positive and negative poles of power source, usually a Li-Po rechargeable battery.
+To learn how the circuit works and understand where to connect LED, resistors and button, look at following scheme. Blue and red wires on breadboard match with positive and negative poles of power source, usually a Li-Po rechargeable battery.
 
 <img src="https://raw.githubusercontent.com/opencarecc/rampette/master/chiamata/iteration2/trasmitter/transmitter.png" width="600">
 
@@ -37,7 +37,7 @@ The receiver is the FEATHER 32U4 RFM95 LORA RADIO module you see in the picture,
 
 <img src="https://cdn-shop.adafruit.com/970x728/3078-04.jpg" width="500">
 
-Like as for the transmitter you can follow the circuit diagram to understand where to solder wires.
+As for transmitter you can follow circuit diagram to know where to solder wires.
 
 <img src="https://raw.githubusercontent.com/opencarecc/rampette/master/chiamata/iteration2/receiver/receiver.png" width="800">
 
@@ -208,7 +208,7 @@ And you have to save in your folder these files which are needed:
 [[https://github.com/adafruit/Adafruit_BluefruitLE_nRF51/blob/master/Adafruit_BluefruitLE_UART.h]]
 * BluefruitConfig.h [[https://github.com/opencarecc/rampette/blob/master/chiamata/iteration2/trasmitter/breadboardProtoTrasmitter/BluefruitConfig.h]]
 
-Now here is the Receiver code:
+Now here is Receiver code:
 ```Processing
 #include <Adafruit_NeoPixel.h>
 #include "NeoPatterns.h"
