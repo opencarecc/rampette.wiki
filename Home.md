@@ -340,6 +340,11 @@ And save these files too:
 * Adafruit_NeoPixel.h
 [[https://github.com/adafruit/Adafruit_NeoPixel/blob/master/Adafruit_NeoPixel.h]]
 
+# App
+The team developed an App so that the user can see nearest shop with this service. To install this software follow this steps:
+
+-DA COMPLETARE!-
+
 # 3D printed cases
 We designed a pair of containers for both transmitter and receiver. You can easily print them if you have a 3D printer at home, otherwise you can ask a MakerSpace for help.
 
@@ -353,7 +358,14 @@ You can download .STL files for cases here:
 
 You have to cut from a Plexiglas sheet the rear covers.
 ...
- 
+-DA COMPLETARE- 
+
+
+# The sticker
+Use this image to print a sticker to be glued to both devices:
+<img src="https://github.com/opencarecc/rampette/blob/master/comunicazione/sticker-final-giga.png?raw=true" width="400">
+And this file [[https://github.com/opencarecc/rampette/blob/master/comunicazione/sticker%20final.ai]] if you need to modify the graphic.
+
 # Assembling
 Once you had both cases printed, you can insert components and lock them in place before close the covers.
 Look at pictures to see how the inside should appear.
