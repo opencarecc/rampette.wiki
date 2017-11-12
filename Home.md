@@ -363,7 +363,9 @@ You have to cut from a Plexiglas sheet the rear covers.
 
 # The sticker
 Use this image to print a sticker to be glued to both devices:
+
 <img src="https://github.com/opencarecc/rampette/blob/master/comunicazione/sticker-final-giga.png?raw=true" width="400">
+
 And this file [[https://github.com/opencarecc/rampette/blob/master/comunicazione/sticker%20final.ai]] if you need to modify the graphic.
 
 # Assembling
