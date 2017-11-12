@@ -17,7 +17,7 @@ Then you also need some other more common components:
 * a little push-button for PCB
 * a piezo-speaker like this one [[https://www.sparkfun.com/products/11089]]
 * a NPN transistor like 2N3904
-* a SPDT slide-switch with three terminals like this one [[https://www.sparkfun.com/products/14330]]
+* an 1p3t or 2p3t switch with four terminals like this one [[https://spanish.alibaba.com/product-detail/4-position-slide-switch-ss-23d03-321219961.html]]
 * a vibration motor like [[https://www.sparkfun.com/products/8449]]
 * a diode like 1N4001 
 * a few centimeters of Adafruit NeoPixel digital RGB LED strip [[https://www.adafruit.com/product/1376]]
