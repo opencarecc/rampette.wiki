@@ -356,9 +356,10 @@ You can download .STL files for cases here:
 * Transmitter: [[https://drive.google.com/open?id=0B0qvUw7NPWMFcXpaM3FrT0FPRUU]]
 * Receiver: [[https://drive.google.com/open?id=0B0qvUw7NPWMFYXB0amtlNGIwOVk]]
 
-You have to cut from a Plexiglas sheet the rear covers.
-...
--DA COMPLETARE- 
+You have to cut from a Plexiglas sheet the rear covers:
+[[https://github.com/opencarecc/rampette/blob/master/chiamata/iteration1/PROTOTYPES/3.c_device/cutting_files/modelli%20prototipi.dxf]]
+
+-DA verificare- 
 
 
 # The sticker
@@ -366,7 +367,7 @@ Use this image to print a sticker to be glued to both devices:
 
 <img src="https://github.com/opencarecc/rampette/blob/master/comunicazione/sticker-final-giga.png?raw=true" width="400">
 
-And this file [[https://github.com/opencarecc/rampette/blob/master/comunicazione/sticker%20final.ai]] if you need to modify the graphic.
+And this file: [[https://github.com/opencarecc/rampette/blob/master/comunicazione/sticker%20final.ai]] if you need to modify the graphic.
 
 # Assembling
 Once you had both cases printed, you can insert components and lock them in place before close the covers.
