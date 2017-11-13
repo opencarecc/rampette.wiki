@@ -357,10 +357,9 @@ You can download .STL files for cases here:
 * Receiver: [[https://drive.google.com/open?id=0B0qvUw7NPWMFYXB0amtlNGIwOVk]]
 
 You have to cut from a Plexiglas sheet the rear covers:
-[[https://github.com/opencarecc/rampette/blob/master/chiamata/iteration1/PROTOTYPES/3.c_device/cutting_files/modelli%20prototipi.dxf]]
+[[https://github.com/opencarecc/rampette/blob/master/chiamata/iteration2/trasmitter/3d%20model/transmitter%20back.dxf]]
 
--DA verificare- 
-
+[[https://github.com/opencarecc/rampette/blob/master/chiamata/iteration2/receiver/3d%20model/receiver%20back.dxf]]
 
 # The sticker
 Use this image to print a sticker to be glued to both devices:
