@@ -353,12 +353,16 @@ We designed a pair of containers for both transmitter and receiver. You can easi
 <img src="https://github.com/opencarecc/rampette/blob/master/chiamata/iteration2/trasmitter/transmit02.jpg" width="600">
 
 You can download .STL files for cases here:
-* Transmitter: [[https://drive.google.com/open?id=0B0qvUw7NPWMFcXpaM3FrT0FPRUU]]
-* Receiver: [[https://drive.google.com/open?id=0B0qvUw7NPWMFYXB0amtlNGIwOVk]]
+* Transmitter: [[https://github.com/opencarecc/rampette/blob/master/chiamata/iteration2/trasmitter/3d%20model/transmitter.stl]]
+* Receiver: [[https://github.com/opencarecc/rampette/blob/master/chiamata/iteration2/receiver/3d%20model/receiver.stl]]
 
-You have to cut from a Plexiglas sheet the rear covers:
-[[https://github.com/opencarecc/rampette/blob/master/chiamata/iteration2/trasmitter/3d%20model/transmitter%20back.dxf]]
+3DM files from here:
+* Transmitter: [[https://github.com/opencarecc/rampette/blob/master/chiamata/iteration2/trasmitter/3d%20model/transmitter.3dm]]
+* Receiver: [[https://github.com/opencarecc/rampette/blob/master/chiamata/iteration2/receiver/3d%20model/receiver.3dm]]
 
+You have also to cut from a 4 or 5 mm thick Plexiglas sheet the rear covers:
+* Transmitter: [[https://github.com/opencarecc/rampette/blob/master/chiamata/iteration2/trasmitter/3d%20model/transmitter%20back.dxf]]
+* Receiver:
 [[https://github.com/opencarecc/rampette/blob/master/chiamata/iteration2/receiver/3d%20model/receiver%20back.dxf]]
 
 # The sticker
