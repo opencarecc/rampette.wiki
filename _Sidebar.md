@@ -5,6 +5,8 @@
     * [Receiver](https://github.com/opencarecc/rampette/wiki#receiver)
 * [Software](https://github.com/opencarecc/rampette/wiki#software)
 * [Code](https://github.com/opencarecc/rampette/wiki#code)
+    * [Transmitter](https://github.com/opencarecc/rampette/wiki#transmitter-1)
+    * [Receiver](https://github.com/opencarecc/rampette/wiki#receiver-1)
 * [App](https://github.com/opencarecc/rampette/wiki#app)
 * [3D printed cases](https://github.com/opencarecc/rampette/wiki#3d-printed-cases)
 * [The sticker](https://github.com/opencarecc/rampette/wiki#the-sticker)
