@@ -407,13 +407,18 @@ Secure back covers in position with two or three little bolts and an hex key.
 <kbd><img src="https://raw.githubusercontent.com/opencarecc/rampette/master/chiamata/iteration2/trasmitter/transmit03.jpg" width="600"></kbd>
 
 # How to use devices
-Transmitter and receiver have very simple instructions, you probably don't either have to read them... anyway here they are.
+Transmitter and receiver have very simple instructions, you probably don't either have to read them... anyway here they are. Remember that both devices can be charged by micro-USB socket.
 
 ## Transmitter
+Once you push the button, the light will show these two cases: it's a fixed light means that call is sent, it's a flashing light means the call has been received.
 
 <kbd><img src="https://raw.githubusercontent.com/opencarecc/rampette/master/chiamata/iteration2/instructions/2017-11-14_170640.png" width="600"></kbd>
 
 ## Receiver
+The receive also has a slide switch, which select the following warning signals: 
+1) only light 
+2) light and vibration
+3) light vibration and ringtone
 
 <kbd><img src="https://raw.githubusercontent.com/opencarecc/rampette/master/chiamata/iteration2/instructions/2017-11-14_170655.png" width="600"></kbd>
 
