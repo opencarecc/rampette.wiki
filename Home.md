@@ -199,7 +199,7 @@ void BLE_disconnected_callback(void) {
   BLE_connected = false;
 }
 ```
-And you have to save in your folder these files which are needed:
+Remember to save in same folder also files from following list, which are needed to make code working:
 * Adafruit_BLE.h
 [[https://github.com/frep/Arduino/blob/master/libraries/Adafruit_BluefruitLE_nRF51/Adafruit_BLE.h]]
 * Adafruit_BluefruitLE_SPI.h
@@ -334,7 +334,7 @@ void ledComplete() {
   leds.reverse();
 }
 ```
-And save these files too:
+Save in the folder these three files too:
 * notes.h [[https://github.com/opencarecc/rampette/blob/master/chiamata/iteration2/receiver/breadboardProtoReceiver/notes.h]]
 * NeoPatterns.h [[https://github.com/opencarecc/rampette/blob/master/chiamata/iteration2/receiver/breadboardProtoReceiver/NeoPatterns.h]]
 * Adafruit_NeoPixel.h
@@ -351,7 +351,7 @@ Clicking on the icons will bring you to the screen where to decide if calling th
 
 <img src="https://raw.githubusercontent.com/opencarecc/rampette/master/chiamata/iteration2/app/screenshots%20app/2017-11-14_120556.png" width="200"> 
 
-You can also search among businesses of same type, clicking the lens on upper left, and making your choice here.
+You also have opportunity to search among businesses of same type, clicking the lens icon on upper left, and making your choice here.
 
 <img src="https://raw.githubusercontent.com/opencarecc/rampette/master/chiamata/iteration2/app/screenshots%20app/2017-11-14_120621.png" width="200">
 
@@ -359,7 +359,7 @@ If you click the icon with three lines on the bottom of the first screen, you al
 
 <img src="https://raw.githubusercontent.com/opencarecc/rampette/master/chiamata/iteration2/app/screenshots%20app/2017-11-14_120725.png" width="200">
 
-...and give your opinion about accesibility, then upload some pictures too.
+...and give your opinion about accessibility, then upload some pictures too.
 
 <img src="https://raw.githubusercontent.com/opencarecc/rampette/master/chiamata/iteration2/app/screenshots%20app/2017-11-14_120740.png" width="200">
 
@@ -396,6 +396,8 @@ Once you had both cases printed, and you had made all connections, you can inser
 <img src="https://raw.githubusercontent.com/opencarecc/rampette/master/chiamata/iteration2/receiver/receiver01.jpg" width="600">
 
 <img src="https://raw.githubusercontent.com/opencarecc/rampette/master/chiamata/iteration2/trasmitter/transmit04.jpg" width="600">
+
+Secure back covers in position with two or three little bolts and an hex key.
 
 <img src="https://raw.githubusercontent.com/opencarecc/rampette/master/chiamata/iteration2/trasmitter/transmit03.jpg" width="600">
 
