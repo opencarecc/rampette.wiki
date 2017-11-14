@@ -1,4 +1,3 @@
-* [INDEX]
 * [_∽build the Rampette device~_](https://github.com/opencarecc/rampette/wiki#build-the-rampette-device)
 * [Introduction](https://github.com/opencarecc/rampette/wiki#introduction)
 * [B.O.M.](https://github.com/opencarecc/rampette/wiki#bom)
