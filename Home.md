@@ -23,7 +23,8 @@ Then you also need some other more common components:
 * a few centimeters of Adafruit NeoPixel digital RGB LED strip [[https://www.adafruit.com/product/1376]]
 * two Lithium Ion Batteries, like [[https://www.sparkfun.com/products/13854]]
 
-# Transmitter
+# Schematics
+## Transmitter
 The transmitter device is composed by two different modules (FEATHER M0 BLUEFRUIT LE and LORA RADIO FEATHERWING), which are overlapped one on each-other and connected together as in the picture.
 
 <img src="https://cdn-shop.adafruit.com/970x728/3231-06.jpg" width="500">
@@ -32,7 +33,7 @@ To learn how the circuit works and understand where to connect LED, resistors an
 
 <img src="https://raw.githubusercontent.com/opencarecc/rampette/master/chiamata/iteration2/trasmitter/transmitter.png" width="600">
 
-# Receiver
+## Receiver
 The receiver is the FEATHER 32U4 RFM95 LORA RADIO module you see in the picture, and you need to connect to it some more components, as the speaker, the switch, and an RGB LED strip.
 
 <img src="https://cdn-shop.adafruit.com/970x728/3078-04.jpg" width="500">
