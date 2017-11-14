@@ -406,4 +406,4 @@ Secure back covers in position with two or three little bolts and an hex key.
 
 <img src="https://raw.githubusercontent.com/opencarecc/rampette/master/chiamata/iteration2/trasmitter/transmit03.jpg" width="600">
 
-Your remote controlled technological doorbell is now completed and ready to use. Let us know if you made it and how you would improve the project. And congrats to had achieved the bottom line of this tutorial.
+Your remote web-controlled technological IoT doorbell is now completed and ready to use. Let us know if you made it and how you would improve the project. And congrats to had achieved the bottom line of this tutorial.
