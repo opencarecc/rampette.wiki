@@ -341,7 +341,29 @@ And save these files too:
 [[https://github.com/adafruit/Adafruit_NeoPixel/blob/master/Adafruit_NeoPixel.h]]
 
 # App
-The team developed an App so that the user can see nearest shop with this service. To install this software follow ...
+The team developed an App so that the user can see nearest shop with this service. To install this software, made with framework Ionic ([[http://ionicframework.com]]) follow the guide here: [[https://github.com/opencarecc/rampette/tree/master/chiamata/iteration2/app]]
+
+How the app works? Thanks to GPS you can see your position on the map, and also have a look at some icons around you. You notice that each icon correspond to a specific type of business.  
+
+<img src="https://raw.githubusercontent.com/opencarecc/rampette/master/chiamata/iteration2/app/screenshots%20app/2017-11-14_120541.png" width="200">
+
+Clicking on the icons will bring you to the screen where to decide if calling them or reaching them.
+
+<img src="https://raw.githubusercontent.com/opencarecc/rampette/master/chiamata/iteration2/app/screenshots%20app/2017-11-14_120556.png" width="200"> 
+
+
+<img src="https://raw.githubusercontent.com/opencarecc/rampette/master/chiamata/iteration2/app/screenshots%20app/2017-11-14_120621.png" width="200">
+
+
+<img src="https://raw.githubusercontent.com/opencarecc/rampette/master/chiamata/iteration2/app/screenshots%20app/2017-11-14_120705.png" width="200">
+
+
+<img src="https://raw.githubusercontent.com/opencarecc/rampette/master/chiamata/iteration2/app/screenshots%20app/2017-11-14_120725.png" width="200">
+
+
+<img src="https://raw.githubusercontent.com/opencarecc/rampette/master/chiamata/iteration2/app/screenshots%20app/2017-11-14_120740.png" width="200">
+
+
 
 -DA COMPLETARE!-
 
