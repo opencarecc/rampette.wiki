@@ -1,0 +1,12 @@
+* [INDEX]
+* [_∽build the Rampette device~_](https://github.com/opencarecc/rampette/wiki#build-the-rampette-device)
+* [Introduction](https://github.com/opencarecc/rampette/wiki#introduction)
+* [B.O.M.](https://github.com/opencarecc/rampette/wiki#bom)
+* [Transmitter](https://github.com/opencarecc/rampette/wiki#transmitter)
+* [Receiver](https://github.com/opencarecc/rampette/wiki#receiver)
+* [Software](https://github.com/opencarecc/rampette/wiki#software)
+* [Code](https://github.com/opencarecc/rampette/wiki#code)
+* [App](https://github.com/opencarecc/rampette/wiki#app)
+* [3D printed cases](https://github.com/opencarecc/rampette/wiki#3d-printed-cases)
+* [The sticker](https://github.com/opencarecc/rampette/wiki#the-sticker)
+* [Assembling](https://github.com/opencarecc/rampette/wiki#assembling)
