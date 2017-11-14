@@ -398,23 +398,23 @@ And this file: [[https://github.com/opencarecc/rampette/blob/master/comunicazion
 # Assembling
 Once you had both cases printed, and you had made all connections, you can insert components and lock them in place before closing the backs. Look at pictures to see how the inside should appear.
 
-<img src="https://raw.githubusercontent.com/opencarecc/rampette/master/chiamata/iteration2/receiver/receiver01.jpg" width="600">
+<kbd><img src="https://raw.githubusercontent.com/opencarecc/rampette/master/chiamata/iteration2/receiver/receiver01.jpg" width="600"></kbd>
 
-<img src="https://raw.githubusercontent.com/opencarecc/rampette/master/chiamata/iteration2/trasmitter/transmit04.jpg" width="600">
+<kbd><img src="https://raw.githubusercontent.com/opencarecc/rampette/master/chiamata/iteration2/trasmitter/transmit04.jpg" width="600"></kbd>
 
 Secure back covers in position with two or three little bolts and an hex key.
 
-<img src="https://raw.githubusercontent.com/opencarecc/rampette/master/chiamata/iteration2/trasmitter/transmit03.jpg" width="600">
+<kbd><img src="https://raw.githubusercontent.com/opencarecc/rampette/master/chiamata/iteration2/trasmitter/transmit03.jpg" width="600"></kbd>
 
 # How to use devices
 Transmitter and receiver have very simple instructions, you probably don't either have to read them... anyway here they are.
 
 ## Transmitter
 
-<img src="https://raw.githubusercontent.com/opencarecc/rampette/master/chiamata/iteration2/instructions/2017-11-14_170640.png" width="600">
+<kbd><img src="https://raw.githubusercontent.com/opencarecc/rampette/master/chiamata/iteration2/instructions/2017-11-14_170640.png" width="600"></kbd>
 
 ## Receiver
 
-<img src="https://raw.githubusercontent.com/opencarecc/rampette/master/chiamata/iteration2/instructions/2017-11-14_170655.png" width="600">
+<kbd><img src="https://raw.githubusercontent.com/opencarecc/rampette/master/chiamata/iteration2/instructions/2017-11-14_170655.png" width="600"></kbd>
 
 Your remote web-controlled technological IoT doorbell is now completed and ready to use. Let us know if you made it and how you would improve the project. And congrats to had achieved the bottom line of this tutorial.
