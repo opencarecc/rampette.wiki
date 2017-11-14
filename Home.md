@@ -351,7 +351,7 @@ Clicking on the icons will bring you to the screen where to decide if calling th
 
 <img src="https://raw.githubusercontent.com/opencarecc/rampette/master/chiamata/iteration2/app/screenshots%20app/2017-11-14_120556.png" width="200"> 
 
-You can also search among the same type of business, clicking the lens on upper left, and making your choice here.
+You can also search among businesses of same type, clicking the lens on upper left, and making your choice here.
 
 <img src="https://raw.githubusercontent.com/opencarecc/rampette/master/chiamata/iteration2/app/screenshots%20app/2017-11-14_120621.png" width="200">
 
