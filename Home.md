@@ -406,4 +406,15 @@ Secure back covers in position with two or three little bolts and an hex key.
 
 <img src="https://raw.githubusercontent.com/opencarecc/rampette/master/chiamata/iteration2/trasmitter/transmit03.jpg" width="600">
 
+# How to use devices
+Transmitter and receiver have very simple instructions, you probably don't either have to read them... anyway here they are.
+
+## Transmitter
+
+<img src="https://raw.githubusercontent.com/opencarecc/rampette/master/chiamata/iteration2/instructions/2017-11-14_170640.png" width="600">
+
+## Receiver
+
+<img src="https://raw.githubusercontent.com/opencarecc/rampette/master/chiamata/iteration2/instructions/2017-11-14_170655.png" width="600">
+
 Your remote web-controlled technological IoT doorbell is now completed and ready to use. Let us know if you made it and how you would improve the project. And congrats to had achieved the bottom line of this tutorial.
