@@ -391,13 +391,12 @@ Use this image to print a sticker to be glued to both devices:
 And this file: [[https://github.com/opencarecc/rampette/blob/master/comunicazione/sticker%20final.ai]] if you need to modify the graphic.
 
 # Assembling
-Once you had both cases printed, you can insert components and lock them in place before close the covers.
-Look at pictures to see how the inside should appear.
+Once you had both cases printed, and you had made all connections, you can insert components and lock them in place before closing the backs. Look at pictures to see how the inside should appear.
 
 <img src="https://raw.githubusercontent.com/opencarecc/rampette/master/chiamata/iteration2/receiver/receiver01.jpg" width="600">
 
 <img src="https://raw.githubusercontent.com/opencarecc/rampette/master/chiamata/iteration2/trasmitter/transmit04.jpg" width="600">
 
 <img src="https://raw.githubusercontent.com/opencarecc/rampette/master/chiamata/iteration2/trasmitter/transmit03.jpg" width="600">
-...
-...
+
+Your remote controlled technological doorbell is now completed and ready to use. Let us know if you made it and how you would improve the project. And congrats to had achieved the bottom line of this tutorial.
