@@ -11,3 +11,6 @@
 * [3D printed cases](https://github.com/opencarecc/rampette/wiki#3d-printed-cases)
 * [The sticker](https://github.com/opencarecc/rampette/wiki#the-sticker)
 * [Assembling](https://github.com/opencarecc/rampette/wiki#assembling)
+* [How to use devices](https://github.com/opencarecc/rampette/wiki#how-to-use-devices)
+    *[Transmitter](https://github.com/opencarecc/rampette/wiki#transmitter-2)
+    *[Receiver](https://github.com/opencarecc/rampette/wiki#receiver-2)
