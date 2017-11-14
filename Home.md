@@ -341,9 +341,9 @@ And save these files too:
 [[https://github.com/adafruit/Adafruit_NeoPixel/blob/master/Adafruit_NeoPixel.h]]
 
 # App
-The team developed an App so that the user can see nearest shop with this service. To install this software, made with framework Ionic ([[http://ionicframework.com]]) follow the guide here: [[https://github.com/opencarecc/rampette/tree/master/chiamata/iteration2/app]]
+The team developed an App so that the user can see nearest shop with this service, and of course call for assistance. To install this software, made from framework Ionic ([[http://ionicframework.com]]), follow the guide here: [[https://github.com/opencarecc/rampette/tree/master/chiamata/iteration2/app]]
 
-How the app works? Thanks to GPS you can see your position on the map, and also have a look at some icons around you. You notice that each icon correspond to a specific type of business.  
+How the app works? Thanks to GPS you can see your position on the map, and also have a look at some icons around you. You notice that each icon corresponds to a specific type of business.  
 
 <img src="https://raw.githubusercontent.com/opencarecc/rampette/master/chiamata/iteration2/app/screenshots%20app/2017-11-14_120541.png" width="200">
 
@@ -351,21 +351,17 @@ Clicking on the icons will bring you to the screen where to decide if calling th
 
 <img src="https://raw.githubusercontent.com/opencarecc/rampette/master/chiamata/iteration2/app/screenshots%20app/2017-11-14_120556.png" width="200"> 
 
+You can also search among the same type of business, clicking the lens on upper left, and making your choice here.
 
 <img src="https://raw.githubusercontent.com/opencarecc/rampette/master/chiamata/iteration2/app/screenshots%20app/2017-11-14_120621.png" width="200">
 
-
-<img src="https://raw.githubusercontent.com/opencarecc/rampette/master/chiamata/iteration2/app/screenshots%20app/2017-11-14_120705.png" width="200">
-
+If you click the icon with three lines on the bottom of the first screen, you also can rate a store. Select the business from the list...
 
 <img src="https://raw.githubusercontent.com/opencarecc/rampette/master/chiamata/iteration2/app/screenshots%20app/2017-11-14_120725.png" width="200">
 
+...and give your opinion about accesibility, then upload some pictures too.
 
 <img src="https://raw.githubusercontent.com/opencarecc/rampette/master/chiamata/iteration2/app/screenshots%20app/2017-11-14_120740.png" width="200">
-
-
-
--DA COMPLETARE!-
 
 # 3D printed cases
 We designed a pair of containers for both transmitter and receiver. You can easily print them if you have a 3D printer at home, otherwise you can ask a MakerSpace for help.
