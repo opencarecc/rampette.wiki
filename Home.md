@@ -341,7 +341,7 @@ And save these files too:
 [[https://github.com/adafruit/Adafruit_NeoPixel/blob/master/Adafruit_NeoPixel.h]]
 
 # App
-The team developed an App so that the user can see nearest shop with this service. To install this software follow this steps:
+The team developed an App so that the user can see nearest shop with this service. To install this software follow ...
 
 -DA COMPLETARE!-
 
