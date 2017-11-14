@@ -415,7 +415,7 @@ Once you push the button, the light will show these two cases: it's a fixed ligh
 <kbd><img src="https://raw.githubusercontent.com/opencarecc/rampette/master/chiamata/iteration2/instructions/2017-11-14_170640.png" width="600"></kbd>
 
 ## Receiver
-The receive also has a slide switch, which select the following warning signals: 
+The receive also has a slide switch, which selects the following warning signals: 
 1) only light 
 2) light and vibration
 3) light vibration and ringtone
