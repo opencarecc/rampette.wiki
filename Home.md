@@ -371,9 +371,9 @@ If you click the icon with three lines on the bottom of the first screen, you al
 # 3D printed cases
 We designed a pair of containers for both transmitter and receiver. You can easily print them if you have a 3D printer at home, otherwise you can ask a MakerSpace for help.
 
-<img src="https://raw.githubusercontent.com/opencarecc/rampette/master/chiamata/iteration2/receiver/transm-receiv.jpg" width="600">
+<kbd><img src="https://raw.githubusercontent.com/opencarecc/rampette/master/chiamata/iteration2/receiver/transm-receiv.jpg" width="600"></kbd>
 
-<img src="https://github.com/opencarecc/rampette/blob/master/chiamata/iteration2/trasmitter/transmit02.jpg" width="600">
+<kbd><img src="https://github.com/opencarecc/rampette/blob/master/chiamata/iteration2/trasmitter/transmit02.jpg" width="600"></kbd>
 
 You can download .STL files for cases here:
 * Transmitter: [[https://github.com/opencarecc/rampette/blob/master/chiamata/iteration2/trasmitter/3d%20model/transmitter.stl]]
