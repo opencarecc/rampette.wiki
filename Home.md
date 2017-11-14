@@ -66,6 +66,9 @@ void loop() {
 If the device LED blinks every second it means you can go on loading up the Rampette code.
 
 # Code
+There are obviously two codes to upload, one for each device.
+
+## Transmitter
 The code to load up on the Transmitter is the following:
 
 ```Processing
@@ -209,6 +212,7 @@ Remember to save in same folder also files from following list, which are needed
 [[https://github.com/adafruit/Adafruit_BluefruitLE_nRF51/blob/master/Adafruit_BluefruitLE_UART.h]]
 * BluefruitConfig.h [[https://github.com/opencarecc/rampette/blob/master/chiamata/iteration2/trasmitter/breadboardProtoTrasmitter/BluefruitConfig.h]]
 
+## Receiver
 Now here is Receiver code:
 ```Processing
 #include <Adafruit_NeoPixel.h>
